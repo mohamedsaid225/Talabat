@@ -1,44 +1,43 @@
 # Talabat - E-Commerce Web API
 
-A RESTful E-Commerce Web API built using **ASP.NET Core 8**, following a layered architecture. The project provides backend services for an online shopping application, with integrations for Angular, SQL Server, Redis, and Stripe.
+A RESTful E-Commerce Backend API built using **ASP.NET Core 8** and C#. The project focuses on backend development, database management, caching, and payment integration.
+
+The Angular frontend used with this project was provided as part of the course and was not developed as part of my work.
 
 ## Tech Stack
 
 - **Backend:** ASP.NET Core 8 Web API, C#
-- **Frontend:** Angular
 - **Database:** Microsoft SQL Server
 - **ORM:** Entity Framework Core
 - **Caching:** Redis
 - **Payment Integration:** Stripe
 - **API Documentation:** Swagger / OpenAPI
-- **Architecture:** Layered Architecture
+- **Frontend:** Pre-built Angular application provided by the course
 
 ## Architecture
 
-The solution is organized into the following projects:
+The solution follows a layered architecture and is organized into the following projects:
 
 | Project | Responsibility |
 |---|---|
 | `Talabat.APIs` | API endpoints, controllers, and application configuration |
-| `Talabat.Core` | Domain entities, interfaces, and core business abstractions |
+| `Talabat.Core` | Domain entities, interfaces, and core abstractions |
 | `Talabat.Repository` | Data access, Entity Framework Core, and database operations |
 | `Talabat.Service` | Application services and business logic |
 
 ## Key Features
 
-- RESTful API development using ASP.NET Core 8.
+- Building RESTful APIs using ASP.NET Core 8.
 - Entity Framework Core for database access.
 - SQL Server database integration.
 - Redis integration for caching.
 - Stripe payment integration.
-- Separation of concerns through a layered architecture.
+- Layered architecture and separation of concerns.
 - API documentation using Swagger.
 
 ## Getting Started
 
 ### Prerequisites
-
-Make sure you have the following installed:
 
 - .NET 8 SDK
 - Microsoft SQL Server
@@ -65,11 +64,15 @@ Make sure you have the following installed:
    dotnet restore
    ```
 
-4. Configure your application settings.
+4. Configure your local application settings using User Secrets or environment variables.
 
-   Add your local database connection string, Redis configuration, JWT settings, and Stripe credentials using User Secrets or environment variables.
+   Required settings may include:
+   - SQL Server connection string
+   - Redis configuration
+   - JWT settings
+   - Stripe credentials
 
-   **Do not commit actual credentials or secret keys to the repository.**
+   **Never commit actual credentials or secret keys to the repository.**
 
 5. Apply Entity Framework Core migrations if required:
 
@@ -83,13 +86,13 @@ Make sure you have the following installed:
    dotnet run --project Talabat.APIs/Talabat.APIs.csproj
    ```
 
-7. Open the Swagger UI using the local URL displayed in the terminal.
+7. Open Swagger UI using the local URL displayed in the terminal.
 
 ## Payment Integration
 
-The project integrates with Stripe to support payment processing through Payment Intents and webhook handling.
+The project integrates with Stripe using Payment Intents and webhook handling to process payment events.
 
-Use Stripe test credentials when testing payment functionality locally.
+Use Stripe test credentials when testing locally.
 
 ## Repository
 
@@ -97,4 +100,4 @@ Use Stripe test credentials when testing payment functionality locally.
 
 ---
 
-**Developed as a backend project using ASP.NET Core 8.**
+**Focus:** Backend Development | ASP.NET Core 8 | C#
