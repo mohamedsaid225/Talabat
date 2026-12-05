@@ -1,0 +1,28 @@
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Build files
+**/bin/
+**/obj/
+**/Debug/
+**/Release/
+
+# NuGet
+packages/
+
+# Logs
+*.log
+
+# User-specific configuration
+**/appsettings.Development.json
+**/secrets.json
+
+# Environment variables
+**/.env
+**/.env.*
+
+# User Secrets
+secrets.json
